@@ -3,7 +3,7 @@
  * Enables offline functionality
  */
 
-const CACHE_NAME = 'aar-generator-v11';
+const CACHE_NAME = 'aar-generator-v12';
 
 // Use relative URLs for GitHub Pages compatibility
 const urlsToCache = [

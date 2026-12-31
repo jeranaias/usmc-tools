@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jeranaias.github.io/restriction-tracker/sitemap.xml
+Sitemap: https://jeranaias.github.io/usmc-tools/tools/restriction-tracker/sitemap.xml

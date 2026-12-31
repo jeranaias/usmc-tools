@@ -4,7 +4,7 @@
 
 Free, mobile-first PFT/CFT calculator and proctor worksheet for Marine Corps fitness test monitoring. Generate official NAVMC 11622 Performance Worksheets directly from your phone or computer.
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen)](https://jeranaias.github.io/pft-cft-proctor)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen)](https://jeranaias.github.io/usmc-tools/tools/pft-cft-proctor/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ---
@@ -52,7 +52,7 @@ Three display modes optimized for different environments:
 ## Installation
 
 ### Use Online (Recommended)
-Visit **[jeranaias.github.io/pft-cft-proctor](https://jeranaias.github.io/pft-cft-proctor)**
+Visit **[jeranaias.github.io/usmc-tools/tools/pft-cft-proctor](https://jeranaias.github.io/usmc-tools/tools/pft-cft-proctor/)**
 
 ### Install as App (PWA)
 1. Visit the site in Chrome, Edge, or Safari
@@ -61,8 +61,8 @@ Visit **[jeranaias.github.io/pft-cft-proctor](https://jeranaias.github.io/pft-cf
 
 ### Run Locally
 ```bash
-git clone https://github.com/jeranaias/pft-cft-proctor.git
-cd pft-cft-proctor
+git clone https://github.com/jeranaias/usmc-tools.git
+cd usmc-tools/tools/pft-cft-proctor
 # Open index.html in any browser
 ```
 
@@ -139,8 +139,8 @@ MIT License - See [LICENSE](LICENSE) file for details.
 This tool is part of the [USMC Tools](https://jeranaias.github.io/usmc-tools/) suite of free, open-source administrative tools for Marines.
 
 **Other tools in the suite:**
-- [OSMEAC Generator](https://jeranaias.github.io/osmeac-generator/) - Operations order builder
-- [Award Write-Up Generator](https://jeranaias.github.io/award-writeup-generator/) - NAM/NCM/MSM citation builder
+- [OSMEAC Generator](https://jeranaias.github.io/usmc-tools/tools/osmeac-generator/) - Operations order builder
+- [Award Write-Up Generator](https://jeranaias.github.io/usmc-tools/tools/award-writeup-generator/) - NAM/NCM/MSM citation builder
 - [Naval letters (DonDocs)](https://dondocs.marines.dev) - Official correspondence formatter
 
 ---

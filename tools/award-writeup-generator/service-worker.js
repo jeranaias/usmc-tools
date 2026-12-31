@@ -3,7 +3,7 @@
  * Enables offline functionality via caching
  */
 
-const CACHE_NAME = 'award-writeup-generator-v3';
+const CACHE_NAME = 'award-writeup-generator-v4';
 
 const urlsToCache = [
   './',

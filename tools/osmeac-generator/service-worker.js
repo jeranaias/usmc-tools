@@ -3,7 +3,7 @@
  * Enables offline functionality for field use
  */
 
-const CACHE_NAME = 'osmeac-v4';
+const CACHE_NAME = 'osmeac-v5';
 const urlsToCache = [
   './',
   './index.html',

@@ -1,14 +1,14 @@
 # OSMEAC Generator
 
-[![Live Demo](https://img.shields.io/badge/demo-live-success)](https://jeranaias.github.io/osmeac-generator/)
-[![PWA Ready](https://img.shields.io/badge/PWA-ready-blue)](https://jeranaias.github.io/osmeac-generator/)
-[![Offline Capable](https://img.shields.io/badge/offline-capable-green)](https://jeranaias.github.io/osmeac-generator/)
+[![Live Demo](https://img.shields.io/badge/demo-live-success)](https://jeranaias.github.io/usmc-tools/tools/osmeac-generator/)
+[![PWA Ready](https://img.shields.io/badge/PWA-ready-blue)](https://jeranaias.github.io/usmc-tools/tools/osmeac-generator/)
+[![Offline Capable](https://img.shields.io/badge/offline-capable-green)](https://jeranaias.github.io/usmc-tools/tools/osmeac-generator/)
 
 **Free, offline-capable 5-paragraph order builder for USMC tactical leaders.**
 
 Build standardized OSMEAC orders with guided prompts, live preview, and tactical night mode. Works completely offline once installed.
 
-[**Try it now**](https://jeranaias.github.io/osmeac-generator/)
+[**Try it now**](https://jeranaias.github.io/usmc-tools/tools/osmeac-generator/)
 
 ---
 
@@ -47,7 +47,7 @@ Install as a Progressive Web App (PWA) and use without internet connection. Perf
 
 ## Quick Start
 
-1. **Visit** [jeranaias.github.io/osmeac-generator](https://jeranaias.github.io/osmeac-generator/)
+1. **Visit** [jeranaias.github.io/usmc-tools/tools/osmeac-generator](https://jeranaias.github.io/usmc-tools/tools/osmeac-generator/)
 2. **Click** each section tab (O-S-M-E-A-C) to build your order
 3. **Fill in** the guided prompts for each subsection
 4. **Preview** your complete order with the Live Preview button
@@ -108,8 +108,8 @@ Install as a Progressive Web App (PWA) and use without internet connection. Perf
 ## Self-Hosting
 
 ```bash
-git clone https://github.com/jeranaias/osmeac-generator.git
-cd osmeac-generator
+git clone https://github.com/jeranaias/usmc-tools.git
+cd usmc-tools/tools/osmeac-generator
 npx serve .
 ```
 
@@ -143,9 +143,9 @@ This generator is part of the [USMC Tools](https://jeranaias.github.io/usmc-tool
 
 Other tools in the suite:
 - [Naval letters (DonDocs)](https://dondocs.marines.dev) - Standard naval correspondence
-- [Award Write-Up Generator](https://jeranaias.github.io/award-writeup-generator/) - Award citations
-- [Page 11 Generator](https://jeranaias.github.io/page11-generator/) - Administrative remarks
-- [Pros/Cons Generator](https://jeranaias.github.io/pros-cons-generator/) - Evaluation bullets
+- [Award Write-Up Generator](https://jeranaias.github.io/usmc-tools/tools/award-writeup-generator/) - Award citations
+- [Page 11 Generator](https://jeranaias.github.io/usmc-tools/tools/page11-generator/) - Administrative remarks
+- [Pros/Cons Generator](https://jeranaias.github.io/usmc-tools/tools/pros-cons-generator/) - Evaluation bullets
 
 ---
 

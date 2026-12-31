@@ -3,7 +3,7 @@
  * Enables offline functionality
  */
 
-const CACHE_NAME = 'pros-cons-generator-v9';
+const CACHE_NAME = 'pros-cons-generator-v10';
 
 const urlsToCache = [
   './',

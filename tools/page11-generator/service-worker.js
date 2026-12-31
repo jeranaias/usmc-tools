@@ -3,7 +3,7 @@
  * Enables offline functionality
  */
 
-const CACHE_NAME = 'page11-generator-v15';
+const CACHE_NAME = 'page11-generator-v16';
 const urlsToCache = [
   './',
   './index.html',

@@ -3,7 +3,7 @@
  * Enables offline functionality
  */
 
-const CACHE_NAME = 'screening-package-builder-v5';
+const CACHE_NAME = 'screening-package-builder-v6';
 const urlsToCache = [
   './',
   './index.html',

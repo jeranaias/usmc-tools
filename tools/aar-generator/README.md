@@ -1,10 +1,10 @@
 # After Action Report Generator
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-success)](https://jeranaias.github.io/aar-generator/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-success)](https://jeranaias.github.io/usmc-tools/tools/aar-generator/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![PWA Ready](https://img.shields.io/badge/PWA-Ready-blueviolet)](https://jeranaias.github.io/aar-generator/)
+[![PWA Ready](https://img.shields.io/badge/PWA-Ready-blueviolet)](https://jeranaias.github.io/usmc-tools/tools/aar-generator/)
 
-> **Live Demo:** [https://jeranaias.github.io/aar-generator/](https://jeranaias.github.io/aar-generator/)
+> **Live Demo:** [https://jeranaias.github.io/usmc-tools/tools/aar-generator/](https://jeranaias.github.io/usmc-tools/tools/aar-generator/)
 
 A free, browser-based tool for generating properly formatted After Action Reports following USMC TECOM format with MCCLL-compatible structure. No installation required - works entirely in your browser, even offline.
 
@@ -41,7 +41,7 @@ A free, browser-based tool for generating properly formatted After Action Report
 
 ## Quick Start
 
-1. Visit [https://jeranaias.github.io/aar-generator/](https://jeranaias.github.io/aar-generator/)
+1. Visit [https://jeranaias.github.io/usmc-tools/tools/aar-generator/](https://jeranaias.github.io/usmc-tools/tools/aar-generator/)
 2. Click **Load Example** to see sample data
 3. Click **Live Preview** to see the formatted output
 4. Modify fields as needed
@@ -98,7 +98,7 @@ This tool implements specifications from:
 ## Installation
 
 ### Web (Recommended)
-Visit [https://jeranaias.github.io/aar-generator/](https://jeranaias.github.io/aar-generator/)
+Visit [https://jeranaias.github.io/usmc-tools/tools/aar-generator/](https://jeranaias.github.io/usmc-tools/tools/aar-generator/)
 
 ### Install as App (PWA)
 
@@ -115,8 +115,8 @@ Once installed, the app works fully offline.
 
 ### Self-Hosted
 ```bash
-git clone https://github.com/jeranaias/aar-generator.git
-cd aar-generator
+git clone https://github.com/jeranaias/usmc-tools.git
+cd usmc-tools/tools/aar-generator
 # Serve with any static file server
 python -m http.server 8000
 ```
@@ -164,8 +164,8 @@ This is part of the [USMC Admin Tools](https://jeranaias.github.io/usmc-tools/) 
 
 **Other Tools:**
 - [Naval letters (DonDocs)](https://dondocs.marines.dev)
-- [OSMEAC Generator](https://jeranaias.github.io/osmeac-generator/)
-- [Award Write-Up Generator](https://jeranaias.github.io/award-writeup-generator/)
+- [OSMEAC Generator](https://jeranaias.github.io/usmc-tools/tools/osmeac-generator/)
+- [Award Write-Up Generator](https://jeranaias.github.io/usmc-tools/tools/award-writeup-generator/)
 
 ---
 
@@ -187,4 +187,4 @@ MIT License - Free to use, modify, and distribute.
 
 ## Contributing
 
-Issues and pull requests welcome at [GitHub](https://github.com/jeranaias/aar-generator).
+Issues and pull requests welcome at [GitHub](https://github.com/jeranaias/usmc-tools/tree/master/tools/aar-generator).

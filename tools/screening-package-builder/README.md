@@ -2,7 +2,7 @@
 
 **Free tool for Marines** · Build screening packages for Warrant Officer, Recruiting Duty, and special duty assignments.
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge)](https://jeranaias.github.io/screening-package-builder/)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge)](https://jeranaias.github.io/usmc-tools/tools/screening-package-builder/)
 [![Part of USMC Tools](https://img.shields.io/badge/USMC-Tools-8B0000?style=for-the-badge)](https://jeranaias.github.io/usmc-tools/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 
@@ -67,7 +67,7 @@ A checklist-driven package builder that helps Marines prepare complete screening
 ## Installation
 
 ### Use Online (Recommended)
-Visit **[jeranaias.github.io/screening-package-builder](https://jeranaias.github.io/screening-package-builder/)**
+Visit **[jeranaias.github.io/usmc-tools/tools/screening-package-builder](https://jeranaias.github.io/usmc-tools/tools/screening-package-builder/)**
 
 ### Install as App
 1. Open the site in Chrome, Edge, or Safari
@@ -76,8 +76,8 @@ Visit **[jeranaias.github.io/screening-package-builder](https://jeranaias.github
 
 ### Run Locally
 ```bash
-git clone https://github.com/jeranaias/screening-package-builder.git
-cd screening-package-builder
+git clone https://github.com/jeranaias/usmc-tools.git
+cd usmc-tools/tools/screening-package-builder
 # Open index.html in browser, or serve with:
 npx serve .
 ```
@@ -132,7 +132,7 @@ This tool was inspired by feedback from the Marine community:
 ## Contributing
 
 Contributions welcome! Please feel free to:
-- Report bugs or request features via [Issues](https://github.com/jeranaias/screening-package-builder/issues)
+- Report bugs or request features via [Issues](https://github.com/jeranaias/usmc-tools/issues)
 - Submit pull requests for improvements
 - Share feedback on [r/USMC](https://reddit.com/r/usmc)
 
@@ -143,12 +143,11 @@ Contributions welcome! Please feel free to:
 This tool is part of the **[USMC Tools](https://jeranaias.github.io/usmc-tools/)** collection — free, open-source administrative tools for Marines.
 
 **Other Tools:**
-- [OSMEAC Generator](https://jeranaias.github.io/osmeac-generator/) — Operations Order Builder
-- [Award Write-Up Generator](https://jeranaias.github.io/award-writeup-generator/) — NAM/Award Citations
-- [Naval Letter Generator](https://jeranaias.github.io/naval-letter-generator/) — Official Correspondence
-- [Restriction Tracker](https://jeranaias.github.io/restriction-tracker/) — Restriction/EPD Management
-- [Pros & Cons Generator](https://jeranaias.github.io/pros-cons-generator/) — Performance Evaluations
-- [Gear Accountability](https://jeranaias.github.io/gear-accountability/) — 782 Gear Tracking
+- [OSMEAC Generator](https://jeranaias.github.io/usmc-tools/tools/osmeac-generator/) — Operations Order Builder
+- [Award Write-Up Generator](https://jeranaias.github.io/usmc-tools/tools/award-writeup-generator/) — NAM/Award Citations
+- [Naval letters (DonDocs)](https://dondocs.marines.dev) — Official Correspondence
+- [Restriction Tracker](https://jeranaias.github.io/usmc-tools/tools/restriction-tracker/) — Restriction/EPD Management
+- [Pros & Cons Generator](https://jeranaias.github.io/usmc-tools/tools/pros-cons-generator/) — Performance Evaluations
 
 ---
 

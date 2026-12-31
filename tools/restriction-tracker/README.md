@@ -1,12 +1,12 @@
 # Restriction Tracker
 
 [![USMC Tools](https://img.shields.io/badge/USMC-Tools-8B0000?style=flat-square)](https://jeranaias.github.io/usmc-tools/)
-[![PWA Ready](https://img.shields.io/badge/PWA-Ready-5C1A1A?style=flat-square)](https://jeranaias.github.io/restriction-tracker/)
+[![PWA Ready](https://img.shields.io/badge/PWA-Ready-5C1A1A?style=flat-square)](https://jeranaias.github.io/usmc-tools/tools/restriction-tracker/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 
 Digital muster log for personnel on restriction or EPD punishment. A mobile-friendly sign-in tracking tool for USMC units.
 
-**[Launch App](https://jeranaias.github.io/restriction-tracker/)** · **[Report Issue](https://github.com/jeranaias/restriction-tracker/issues)** · **[USMC Tools Suite](https://jeranaias.github.io/usmc-tools/)**
+**[Launch App](https://jeranaias.github.io/usmc-tools/tools/restriction-tracker/)** · **[Report Issue](https://github.com/jeranaias/usmc-tools/issues)** · **[USMC Tools Suite](https://jeranaias.github.io/usmc-tools/)**
 
 ---
 
@@ -43,7 +43,7 @@ Digital muster log for personnel on restriction or EPD punishment. A mobile-frie
 
 ## Quick Start
 
-1. **Open the app** - Go to [restriction-tracker](https://jeranaias.github.io/restriction-tracker/)
+1. **Open the app** - Go to [restriction-tracker](https://jeranaias.github.io/usmc-tools/tools/restriction-tracker/)
 2. **Install for offline use** - Add to home screen (mobile) or install as app (desktop)
 3. **Configure settings** - Set your unit name and default recorder
 4. **Add restrictees** - Enter personnel from NJP paperwork
@@ -210,8 +210,8 @@ This tool was inspired by feedback from the r/USMC community:
 ## Related Tools
 
 - **[Naval letters (DonDocs)](https://dondocs.marines.dev)** - Official correspondence generator
-- **[OSMEAC Generator](https://jeranaias.github.io/osmeac-generator/)** - Operations order generator
-- **[Award Write-up Generator](https://jeranaias.github.io/award-writeup-generator/)** - Award recommendation generator
+- **[OSMEAC Generator](https://jeranaias.github.io/usmc-tools/tools/osmeac-generator/)** - Operations order generator
+- **[Award Write-up Generator](https://jeranaias.github.io/usmc-tools/tools/award-writeup-generator/)** - Award recommendation generator
 - **[USMC Tools Suite](https://jeranaias.github.io/usmc-tools/)** - Complete admin tools collection
 
 ---

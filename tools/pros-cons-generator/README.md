@@ -4,7 +4,7 @@
 
 A free, offline-capable tool with phrase banks, templates, live PDF preview, and mark alignment checking.
 
-[**Try it Live**](https://jeranaias.github.io/pros-cons-generator/) | [USMC Tools Suite](https://jeranaias.github.io/usmc-tools/)
+[**Try it Live**](https://jeranaias.github.io/usmc-tools/tools/pros-cons-generator/) | [USMC Tools Suite](https://jeranaias.github.io/usmc-tools/)
 
 ---
 
@@ -72,7 +72,7 @@ A free, offline-capable tool with phrase banks, templates, live PDF preview, and
 ## Installation
 
 ### Use Online
-Visit [jeranaias.github.io/pros-cons-generator](https://jeranaias.github.io/pros-cons-generator/)
+Visit [jeranaias.github.io/usmc-tools/tools/pros-cons-generator](https://jeranaias.github.io/usmc-tools/tools/pros-cons-generator/)
 
 ### Install as App (PWA)
 - **Desktop**: Click the install icon in your browser's address bar
@@ -81,8 +81,8 @@ Visit [jeranaias.github.io/pros-cons-generator](https://jeranaias.github.io/pros
 
 ### Self-Host
 ```bash
-git clone https://github.com/jeranaias/pros-cons-generator.git
-cd pros-cons-generator
+git clone https://github.com/jeranaias/usmc-tools.git
+cd usmc-tools/tools/pros-cons-generator
 # Serve with any static file server
 python -m http.server 8000
 ```

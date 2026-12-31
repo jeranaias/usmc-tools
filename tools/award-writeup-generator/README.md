@@ -3,7 +3,7 @@
 **Free, offline-capable tool for building USMC award citations and Summary of Action narratives**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-gold.svg)](LICENSE)
-[![PWA Ready](https://img.shields.io/badge/PWA-Ready-8B0000.svg)](https://jeranaias.github.io/award-writeup-generator/)
+[![PWA Ready](https://img.shields.io/badge/PWA-Ready-8B0000.svg)](https://jeranaias.github.io/usmc-tools/tools/award-writeup-generator/)
 [![SECNAV M-1650.1](https://img.shields.io/badge/Format-SECNAV%20M--1650.1-333.svg)](#references)
 
 ---
@@ -54,7 +54,7 @@
 ## Installation
 
 ### Use Online
-**[jeranaias.github.io/award-writeup-generator](https://jeranaias.github.io/award-writeup-generator/)**
+**[jeranaias.github.io/usmc-tools/tools/award-writeup-generator](https://jeranaias.github.io/usmc-tools/tools/award-writeup-generator/)**
 
 ### Install as App (PWA)
 - **Desktop**: Click install icon in address bar (Chrome/Edge)
@@ -65,8 +65,8 @@ Once installed, works completely offline.
 
 ### Run Locally
 ```bash
-git clone https://github.com/jeranaias/award-writeup-generator.git
-cd award-writeup-generator
+git clone https://github.com/jeranaias/usmc-tools.git
+cd usmc-tools/tools/award-writeup-generator
 # Open index.html in any browser
 ```
 

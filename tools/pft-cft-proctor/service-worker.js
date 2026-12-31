@@ -3,7 +3,7 @@
  * Enables offline functionality
  */
 
-const CACHE_NAME = 'pft-cft-proctor-v5';
+const CACHE_NAME = 'pft-cft-proctor-v6';
 const urlsToCache = [
   './',
   './index.html',

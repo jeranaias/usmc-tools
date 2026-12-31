@@ -1,14 +1,14 @@
 # Page 11 Entry Generator
 
-[![Live Demo](https://img.shields.io/badge/demo-live-success)](https://jeranaias.github.io/page11-generator/)
-[![PWA Ready](https://img.shields.io/badge/PWA-ready-blue)](https://jeranaias.github.io/page11-generator/)
-[![Offline Capable](https://img.shields.io/badge/offline-capable-green)](https://jeranaias.github.io/page11-generator/)
+[![Live Demo](https://img.shields.io/badge/demo-live-success)](https://jeranaias.github.io/usmc-tools/tools/page11-generator/)
+[![PWA Ready](https://img.shields.io/badge/PWA-ready-blue)](https://jeranaias.github.io/usmc-tools/tools/page11-generator/)
+[![Offline Capable](https://img.shields.io/badge/offline-capable-green)](https://jeranaias.github.io/usmc-tools/tools/page11-generator/)
 
 **Free, offline-capable NAVMC 118(11) entry builder for USMC admin personnel.**
 
 Generate properly formatted Page 11 administrative remarks with pre-built templates, live PDF preview, and IRAM-compliant formatting. Works completely offline once installed.
 
-[**Try it now**](https://jeranaias.github.io/page11-generator/)
+[**Try it now**](https://jeranaias.github.io/usmc-tools/tools/page11-generator/)
 
 ---
 
@@ -48,7 +48,7 @@ Install as a Progressive Web App (PWA) and use without internet connection. Perf
 
 ## Quick Start
 
-1. **Visit** [jeranaias.github.io/page11-generator](https://jeranaias.github.io/page11-generator/)
+1. **Visit** [jeranaias.github.io/usmc-tools/tools/page11-generator](https://jeranaias.github.io/usmc-tools/tools/page11-generator/)
 2. **Select** a category (Training, Counseling, 6105, etc.)
 3. **Choose** the specific entry type
 4. **Fill in** the template fields with guided prompts
@@ -92,8 +92,8 @@ Install as a Progressive Web App (PWA) and use without internet connection. Perf
 ## Self-Hosting
 
 ```bash
-git clone https://github.com/jeranaias/page11-generator.git
-cd page11-generator
+git clone https://github.com/jeranaias/usmc-tools.git
+cd usmc-tools/tools/page11-generator
 npx serve .
 ```
 
@@ -126,10 +126,10 @@ Built based on feedback from the r/USMC community:
 This generator is part of the [USMC Tools](https://jeranaias.github.io/usmc-tools/) suite - free, offline-capable web tools for Marine Corps administrative tasks.
 
 Other tools in the suite:
-- [OSMEAC Generator](https://jeranaias.github.io/osmeac-generator/) - 5-paragraph order builder
+- [OSMEAC Generator](https://jeranaias.github.io/usmc-tools/tools/osmeac-generator/) - 5-paragraph order builder
 - [Naval letters (DonDocs)](https://dondocs.marines.dev) - Standard naval correspondence
-- [Award Write-Up Generator](https://jeranaias.github.io/award-writeup-generator/) - Award citations
-- [Pros/Cons Generator](https://jeranaias.github.io/pros-cons-generator/) - Evaluation bullets
+- [Award Write-Up Generator](https://jeranaias.github.io/usmc-tools/tools/award-writeup-generator/) - Award citations
+- [Pros/Cons Generator](https://jeranaias.github.io/usmc-tools/tools/pros-cons-generator/) - Evaluation bullets
 
 ---
 

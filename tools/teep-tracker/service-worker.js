@@ -3,7 +3,7 @@
  * Provides offline support and caching
  */
 
-const CACHE_NAME = 'teep-tracker-v1';
+const CACHE_NAME = 'teep-tracker-v2';
 
 const ASSETS_TO_CACHE = [
     './',
