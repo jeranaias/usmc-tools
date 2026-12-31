@@ -141,7 +141,7 @@ This tool is part of the [USMC Tools](https://jeranaias.github.io/usmc-tools/) s
 **Other tools in the suite:**
 - [OSMEAC Generator](https://jeranaias.github.io/osmeac-generator/) - Operations order builder
 - [Award Write-Up Generator](https://jeranaias.github.io/award-writeup-generator/) - NAM/NCM/MSM citation builder
-- [Naval Letter Format](https://jeranaias.github.io/navalletterformat/) - Official correspondence formatter
+- [Naval letters (DonDocs)](https://dondocs.marines.dev) - Official correspondence formatter
 
 ---
 

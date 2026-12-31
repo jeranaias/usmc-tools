@@ -142,7 +142,7 @@ Built based on feedback from the r/USMC community:
 This generator is part of the [USMC Tools](https://jeranaias.github.io/usmc-tools/) suite - free, offline-capable web tools for Marine Corps administrative tasks.
 
 Other tools in the suite:
-- [Naval Letter Format](https://jeranaias.github.io/navalletterformat/) - Standard naval correspondence
+- [Naval letters (DonDocs)](https://dondocs.marines.dev) - Standard naval correspondence
 - [Award Write-Up Generator](https://jeranaias.github.io/award-writeup-generator/) - Award citations
 - [Page 11 Generator](https://jeranaias.github.io/page11-generator/) - Administrative remarks
 - [Pros/Cons Generator](https://jeranaias.github.io/pros-cons-generator/) - Evaluation bullets

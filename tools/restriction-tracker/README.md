@@ -209,7 +209,7 @@ This tool was inspired by feedback from the r/USMC community:
 
 ## Related Tools
 
-- **[Naval Letter Format](https://jeranaias.github.io/navalletterformat/)** - Official correspondence generator
+- **[Naval letters (DonDocs)](https://dondocs.marines.dev)** - Official correspondence generator
 - **[OSMEAC Generator](https://jeranaias.github.io/osmeac-generator/)** - Operations order generator
 - **[Award Write-up Generator](https://jeranaias.github.io/award-writeup-generator/)** - Award recommendation generator
 - **[USMC Tools Suite](https://jeranaias.github.io/usmc-tools/)** - Complete admin tools collection

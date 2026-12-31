@@ -16,7 +16,7 @@ Offline-capable tools for the admin work Marines do every week. No accounts, no 
 | Screening Package Builder | Assemble screening packages |
 | T&R Tracker | Track training and readiness events |
 
-Naval letters are handled by the [Naval Letter Generator](https://github.com/jeranaias/navalletterformat).
+Naval letters are handled by [DonDocs](https://github.com/marinecoders/dondocs).
 
 ## Offline use
 

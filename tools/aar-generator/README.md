@@ -163,7 +163,7 @@ Click the theme toggle button in the header to cycle through modes.
 This is part of the [USMC Admin Tools](https://jeranaias.github.io/usmc-tools/) suite - free, open-source tools built for Marines.
 
 **Other Tools:**
-- [Naval Letter Format Generator](https://jeranaias.github.io/navalletterformat/)
+- [Naval letters (DonDocs)](https://dondocs.marines.dev)
 - [OSMEAC Generator](https://jeranaias.github.io/osmeac-generator/)
 - [Award Write-Up Generator](https://jeranaias.github.io/award-writeup-generator/)
 

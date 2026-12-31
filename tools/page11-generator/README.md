@@ -127,7 +127,7 @@ This generator is part of the [USMC Tools](https://jeranaias.github.io/usmc-tool
 
 Other tools in the suite:
 - [OSMEAC Generator](https://jeranaias.github.io/osmeac-generator/) - 5-paragraph order builder
-- [Naval Letter Format](https://jeranaias.github.io/navalletterformat/) - Standard naval correspondence
+- [Naval letters (DonDocs)](https://dondocs.marines.dev) - Standard naval correspondence
 - [Award Write-Up Generator](https://jeranaias.github.io/award-writeup-generator/) - Award citations
 - [Pros/Cons Generator](https://jeranaias.github.io/pros-cons-generator/) - Evaluation bullets
 

@@ -85,7 +85,7 @@ cd award-writeup-generator
 This tool is part of the [USMC Admin Tools](https://jeranaias.github.io/usmc-tools/) collection — free, open-source tools built for Marines.
 
 **Other tools in the suite:**
-- [Naval Letter Format Generator](https://jeranaias.github.io/navalletterformat/)
+- [Naval letters (DonDocs)](https://dondocs.marines.dev)
 - [Page 11 Generator](https://jeranaias.github.io/usmc-tools/)
 - [Counseling Generator](https://jeranaias.github.io/usmc-tools/)
 
